@@ -1,0 +1,29 @@
+{
+  "name": "neural-perframe",
+  "author": "Fernando Braz <hello@fernandobraz.online> (https://github.com/feremabraz)",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "bench": "bun run bench/index.ts",
+    "bench:1958": "bun run bench/1958-perceptron.bench.ts",
+    "bench:1980": "bun run bench/1980-neocognitron.bench.ts",
+    "bench:1997": "bun run bench/1997-longrange.bench.ts",
+    "bench:2013": "bun run bench/2013-word2vec.bench.ts",
+    "bench:fsm": "bun run bench/fsm.bench.ts",
+    "examples": "bun run examples/index.ts",
+    "examples:fsm": "bun run examples/fsm.ts",
+    "examples:fsm-1958": "bun run examples/fsm-1958.ts",
+    "examples:fsm-1980": "bun run examples/fsm-1980.ts",
+    "examples:fsm-1997": "bun run examples/fsm-1997.ts",
+    "examples:fsm-2013": "bun run examples/fsm-2013.ts",
+    "test": "bun test"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "tinybench": "^2.5.1",
+    "zod": "^3.23.8"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
